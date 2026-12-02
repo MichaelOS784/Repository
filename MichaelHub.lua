@@ -1,1 +1,0 @@
-print("MichaelHub loaded successfully!")
